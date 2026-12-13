@@ -3,6 +3,8 @@
 #include <string>
 #include <fstream>
 #include <conio.h>
+#include <iomanip>
+#include <limits>
 
 using namespace std;
 
@@ -25,14 +27,14 @@ inline string getMaskedPassword() {
     return pass;
 }
 
-// BASE CLASS (Demonstrates Inheritance)
+// BASE CLASS (Demonstrates Inheritance & Abstraction)
 class User {
-protected:
-    string email;
-    string password;
+    protected:
+        string email;
+        string password;
 
-public:
-    virtual bool login() {
-        return false;
-    }
+    public:
+        virtual bool login() {
+            return false;
+        }
 };
