@@ -103,9 +103,9 @@ This project is intended for academic use. It uses a console interface and text 
 
 | Name | Enrollment No. |
 | --- | --- |
-| Fenil Pastagia | ET26MTCA029 |
-| Vrunda Trivedi | ET26MTCA062 |
 | Ami Unadkat | ET26MTCA063 |
+| Vrunda Trivedi | ET26MTCA062 |
+| Fenil Pastagia | ET26MTCA029 |
 
 **Project Guide:** Prof. Bhumika Patel
 
